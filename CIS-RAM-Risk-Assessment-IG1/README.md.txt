@@ -1,7 +1,11 @@
 # CIS RAM IG1 Risk Assessment – Case Study
 
+![Cybersecurity Assessment Banner](https://images.unsplash.com/photo-1581090700227-7c1fdb7c83df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMjA3fDB8MHxzZWFyY2h8M3x8Y3liZXJzZWN1dml0eXxlbnwwfHwwfHw%3D&ixlib=rb-4.0.3&q=80&w=1200)
+
 ![Portfolio Project](https://img.shields.io/badge/Portfolio-Project-blue)
-![GRC](https://img.shields.io/badge/GRC-CIS%20RAM-green)
+![CIS RAM](https://img.shields.io/badge/CIS%20RAM-IG1-green)
+![GRC](https://img.shields.io/badge/GRC-Security-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ---
 
@@ -15,6 +19,14 @@ The project includes:
 - **Documentation:** Full risk assessment report summarizing methodology, findings, gaps, and recommendations.  
 - **Templates:** Tools used for risk analysis, including a risk register and likelihood-impact matrix.  
 - **Dashboards:** Visual representations of assessment results, compliance metrics, and gap analysis.
+
+---
+
+## 📑 Table of Contents
+- [Documentation](#-documentation)
+- [Templates](#-templates)
+- [Dashboards](#-dashboards)
+- [Disclaimer](#-disclaimer)
 
 ---
 
@@ -55,11 +67,12 @@ See the [`Dashboards/`](Dashboards/) folder for visualizations of assessment res
 - Overall CIS Controls Compliance  
 - Gap Table Visualizations (Initial Assessment and IG1)
 
-> Dashboards provide a clear, visual overview of risk levels, gaps, and compliance metrics.
+> Example Dashboard:  
+> ![Sample Dashboard](Dashboards/CIS_Control_Questionnaire_Status.png)
 
 ---
 
 ## ⚠️ Disclaimer
 
-This project is a **case study for educational and portfolio purposes only**.  
-All company names, data, and visuals have been **anonymized** to protect confidentiality.
+> This project is a **case study for educational and portfolio purposes only**.  
+> All company names, data, and visuals have been **anonymized** to protect confidentiality.
